@@ -1,0 +1,1 @@
+The one-file setups of Full Compass Accountancy Suite are the files of this release.
